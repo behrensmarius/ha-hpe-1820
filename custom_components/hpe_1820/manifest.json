@@ -1,0 +1,14 @@
+{
+  "domain": "hpe_1820",
+  "name": "HPE OfficeConnect 1820",
+  "codeowners": [
+    "@behrensmarius"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/behrensmarius/ha-hpe-1820",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/behrensmarius/ha-hpe-1820/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
