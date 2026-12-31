@@ -15,7 +15,9 @@ Entwickelt für OfficeConnect 1820 8G (J9979A) mit Firmware PT.02.19. Andere Mod
 
 ## Installation
 
-1. Dieses Repository in HACS als benutzerdefiniertes Repository vom Typ Integration hinzufügen und installieren.
+[![In HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=behrensmarius&repository=ha-hpe-1820&category=integration)
+
+1. Auf den Button klicken, die eigene Home-Assistant-Adresse bestätigen und die Integration in HACS herunterladen. Ohne Button: `https://github.com/behrensmarius/ha-hpe-1820` in HACS als benutzerdefiniertes Repository vom Typ Integration hinzufügen.
 2. Home Assistant neu starten.
 3. Unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** nach „HPE OfficeConnect 1820“ suchen, Adresse und Anmeldung des Switches eintragen.
 
